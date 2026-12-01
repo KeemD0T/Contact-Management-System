@@ -1,0 +1,13 @@
+# Private database credentials
+/classes/db_config.php
+
+# Temporary password generator
+/generate_passowrd.php
+
+# Local and system files
+.DS_Store
+Thumbs.db
+.vscode/
+
+/classes/db_config.php
+/generate_password.php
